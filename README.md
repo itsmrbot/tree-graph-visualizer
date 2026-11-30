@@ -32,7 +32,7 @@ A C++ compiler that supports C++11, such as `g++`.
 
 ### Download
 ```bash
-git clone https://github.com/YOUR-USERNAME/tree-graph-visualizer.git
+git clone https://github.com/itsmrbot/tree-graph-visualizer.git
 cd tree-graph-visualizer
 ```
 
